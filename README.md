@@ -4,7 +4,7 @@
 
 Computer Science graduate from the State University of Zanzibar (SUZA), with hands-on experience developing responsive web applications, integrating APIs and collaborating with engineering teams. I'm based in Zanzibar, Tanzania, and interested in building reliable software that solves real-world problems.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/ibrahim-said-6286ab25a/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/ibrahim-abdalla-6286ab25a/)
 
 ## Technical skills
 
